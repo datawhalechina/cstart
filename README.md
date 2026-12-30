@@ -1,3 +1,7 @@
+> [!WARNING]
+> 本项目已归档（Archived），内容已过时。不建议作为新知识学习，仅可作为历史资料参考。感谢作者曾经的辛勤付出。
+
+
 ![GitHub License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)![GitHub Release](https://img.shields.io/github/v/release/datawhalechina/cstart)![GitHub Issues](https://img.shields.io/github/issues/datawhalechina/cstart?color=lightgreen)![GitHub Pr](https://img.shields.io/github/issues-pr/datawhalechina/cstart?color=lightgreen)![GitHub Starts](https://img.shields.io/github/stars/datawhalechina/cstart)
 
 ---
